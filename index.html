@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/my-website/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>飞天 | Personal Website</title>
+    <meta
+      name="description"
+      content="飞天的个人品牌站：Projects、About、Contact。基于 React + Vite + TypeScript + Tailwind CSS 构建，支持 light/dark。"
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="飞天 | Personal Website" />
+    <meta
+      property="og:description"
+      content="飞天的个人品牌站：Projects、About、Contact。基于 React + Vite + TypeScript + Tailwind CSS 构建，支持 light/dark。"
+    />
+    <!-- NOTE: Replace with your real canonical URL -->
+    <meta property="og:url" content="https://example.com/my-website/" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="飞天 | Personal Website" />
+    <meta
+      name="twitter:description"
+      content="飞天的个人品牌站：Projects、About、Contact。基于 React + Vite + TypeScript + Tailwind CSS 构建，支持 light/dark。"
+    />
+    <script>
+      ;(() => {
+        try {
+          const stored = localStorage.getItem('theme')
+          const systemDark =
+            window.matchMedia &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches
+          const mode = stored === 'dark' || stored === 'light' ? stored : systemDark ? 'dark' : 'light'
+          document.documentElement.classList.toggle('dark', mode === 'dark')
+        } catch {
+          // ignore
+        }
+      })()
+    </script>
+    <script type="module" crossorigin src="/my-website/assets/index-Byb0o46F.js"></script>
+    <link rel="stylesheet" crossorigin href="/my-website/assets/index-DRbU5PAC.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
